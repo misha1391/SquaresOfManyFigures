@@ -1,0 +1,14 @@
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\bin\Debug\net10.0\SquaresOfManyFigures.exe
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\bin\Debug\net10.0\SquaresOfManyFigures.deps.json
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\bin\Debug\net10.0\SquaresOfManyFigures.runtimeconfig.json
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\bin\Debug\net10.0\SquaresOfManyFigures.dll
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\bin\Debug\net10.0\SquaresOfManyFigures.pdb
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\obj\Debug\net10.0\SquaresOfManyFigures.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\obj\Debug\net10.0\SquaresOfManyFigures.AssemblyInfoInputs.cache
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\obj\Debug\net10.0\SquaresOfManyFigures.AssemblyInfo.cs
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\obj\Debug\net10.0\SquaresOfManyFigures.csproj.CoreCompileInputs.cache
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\obj\Debug\net10.0\SquaresOfManyFigures.dll
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\obj\Debug\net10.0\refint\SquaresOfManyFigures.dll
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\obj\Debug\net10.0\SquaresOfManyFigures.pdb
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\obj\Debug\net10.0\SquaresOfManyFigures.genruntimeconfig.cache
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\SquaresOfManyFigures\obj\Debug\net10.0\ref\SquaresOfManyFigures.dll
